@@ -18,7 +18,7 @@ This dataset was created using a structured, step-by-step pipeline optimized for
 
 # Acknowledgements
 We would like to express our sincere gratitude to:
-* Dr. Aravapalli Rama Satish, VIT-AP for their invaluable guidance, constant encouragement, and thoughtful monitoring throughout the creation of this dataset. Their support played a key role in shaping the direction and execution of this work.
+* Dr. Aravapalli Rama Satish and Dr. S. Gopikrishnan, VIT-AP for their invaluable guidance, constant encouragement, and thoughtful monitoring throughout the creation of this dataset. Their support played a key role in shaping the direction and execution of this work.
 * Special thanks also to the participants and faculty members of VIT-AP University who contributed to the handwritten data collection process.
 
 
